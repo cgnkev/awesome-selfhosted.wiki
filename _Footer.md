@@ -1,0 +1,1 @@
+Copyright by [CGNKev.com](www.cgnkev.com)
